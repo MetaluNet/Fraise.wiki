@@ -1,17 +1,15 @@
-# General description
-
-## pied, fruit 
+# pied, fruit 
 id, name, fruit0
 
-## protocol
+# protocol
 bytes/text msg, error detect, bootloader mode
 
-## patches
+# patches
 pied, fruit, send, receive
 
-## firmware
+# firmware
 
-## pic / pico
+# pic / pico
 
-## PCBs
+# PCBs
 
